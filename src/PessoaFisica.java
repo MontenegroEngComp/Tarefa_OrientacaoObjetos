@@ -37,6 +37,7 @@ public class PessoaFisica extends Pessoa {
 
     @Override
     public String toString() {
-        return "Pessoa física\n" + super.toString() + "\nData de nascimento: " + dataNascimento.format(FORMATO_DATA);
+        String data = dataNascimento == null ? "não informada" : dataNascimento.format(FORMATO_DATA);
+        return "Pessoa física\n" + super.toString() + "\nData de nascimento: " + data;
     }
 }
