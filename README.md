@@ -100,6 +100,14 @@ Documento: CNPJ 00.000.000/0000-00
 Razão social: Café Central Ltda.
 ```
 
+## Melhorias aplicadas
+
+Correção feita depois da primeira versão:
+
+| Melhoria | Antes | Agora |
+|---|---|---|
+| Pessoa física sem data de nascimento | Imprimir o objeto encerrava o programa com `NullPointerException` | A data aparece como "não informada" |
+
 ## Limites do projeto
 
 - O foco é a modelagem das classes. O programa não lê dados do console.
